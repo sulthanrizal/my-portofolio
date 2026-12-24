@@ -10,7 +10,7 @@ function initialTheme() {
   } catch {
     /* localStorage unavailable */
   }
-  return 'dark'
+  return 'light'
 }
 
 export function ThemeProvider({ children }) {

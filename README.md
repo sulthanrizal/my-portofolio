@@ -83,14 +83,14 @@ Member – Divisi Riset dan Teknologi (2024 – Sekarang)
 
 ## Website
 
-Landing page satu halaman sudah dibangun (React + Vite + Three.js + Framer Motion):
+Ruang pamer 3D (React + Vite + React Three Fiber):
 
-- **Hero** — 3D interaktif (blob distorsi + wireframe + sparkles, merespons gerakan mouse), nama, CTA (View Projects / Download CV / GitHub)
-- **About** — ringkasan profil + kartu pendidikan
-- **Experience** — timeline 4 pengalaman kerja dengan tech tags
-- **Projects** — 7 kartu project, link Live Site/GitHub terbuka di tab baru
-- **Skills** — marquee berjalan + kategori skill
-- **Contact** — CTA GitHub & Download CV
+- **Ruang Karya**: 7 project sebagai layar di dinding melingkar, dengan maket FM-3D di tengah
+- **Ruang Pengalaman**: pekerjaan, pendidikan, skill, dan kontak, dicapai lewat pintu
+- **Lihat daftar** (`#daftar`): semua isi dalam halaman biasa, juga dipakai otomatis kalau perangkat tidak kuat
+- **Lampu gantung**: ditarik untuk mengganti siang dan malam
+
+Isi diubah di `src/data.js`; kode ruangan ada di `src/galeri`.
 
 Jalankan dengan `npm run dev` → http://localhost:5173
 

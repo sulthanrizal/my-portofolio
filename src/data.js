@@ -1,10 +1,10 @@
-import jobPortalImg from './assets/JobPortal.png'
-import fm3dImg from './assets/fm3d.jpg'
-import sgaCakrawalaImg from './assets/sgaCakrawala.jpg'
-import cakFestImg from './assets/cakrawalafestival.jpg'
-import movieCatalogImg from './assets/movieCatalog.jpg'
-import ptAltindoImg from './assets/ptAltindo.jpg'
-import qurbanAsyikImg from './assets/qurbanAsyik.jpg'
+import jobPortalImg from './assets/karya/jobportal.jpg'
+import fm3dImg from './assets/karya/fm3d.jpg'
+import sgaCakrawalaImg from './assets/karya/sga.jpg'
+import cakFestImg from './assets/karya/cakfest.jpg'
+import movieCatalogImg from './assets/karya/tmdb.jpg'
+import ptAltindoImg from './assets/karya/altindo.jpg'
+import qurbanAsyikImg from './assets/karya/qurban.jpg'
 
 export const profile = {
   name: `Sulthan Rizal Halfa 'Ilmi`,
@@ -17,8 +17,8 @@ export const profile = {
     id: 'Merancang antarmuka yang terasa hidup.',
   },
   summary: {
-    en: 'Fourth-semester Computer Science student at Universitas Cakrawala with hands-on experience building responsive landing pages, organizational websites, and functional applications. I care deeply about clean UI, smooth user experience, and interface optimization.',
-    id: 'Mahasiswa Ilmu Komputer semester empat di Universitas Cakrawala dengan pengalaman langsung membangun landing page responsif, website organisasi, dan aplikasi fungsional. Saya sangat peduli pada UI yang bersih, pengalaman pengguna yang mulus, dan optimasi antarmuka.',
+    en: 'Fifth-semester Computer Science student at Universitas Cakrawala with hands-on experience building responsive landing pages, organizational websites, and functional applications. I care deeply about clean UI, smooth user experience, and interface optimization.',
+    id: 'Mahasiswa Ilmu Komputer semester lima di Universitas Cakrawala dengan pengalaman langsung membangun landing page responsif, website organisasi, dan aplikasi fungsional. Saya sangat peduli pada UI yang bersih, pengalaman pengguna yang mulus, dan optimasi antarmuka.',
   },
   location: 'Jakarta, Indonesia',
   github: 'https://github.com/sulthanrizal',
@@ -32,7 +32,7 @@ export const education = [
     school: 'Universitas Cakrawala',
     place: 'Jakarta Selatan, Indonesia',
     degree: { en: 'Bachelor of Computer Science', id: 'Sarjana Ilmu Komputer' },
-    period: '2024 — 2028 · Semester 4',
+    period: '2024 — 2028 · Semester 5',
   },
   {
     school: 'SMA Minhajushobirin',
@@ -130,7 +130,7 @@ export const projects = [
     },
     tech: ['React.js', 'Tailwind CSS', 'Fetch API'],
     image: jobPortalImg,
-    hue: 262,
+    hue: 338,
     links: [{ type: 'live', url: 'https://lensahire.com/' }],
   },
   {
@@ -142,7 +142,7 @@ export const projects = [
     },
     tech: ['React.js', 'TypeScript', 'Three.js', 'React Three Fiber', 'Zustand'],
     image: fm3dImg,
-    hue: 165,
+    hue: 120,
     links: [
       { type: 'live', url: 'https://fm-3d-two.vercel.app' },
       { type: 'github', url: 'https://github.com/sulthanrizal/FM-3D' },
@@ -157,7 +157,7 @@ export const projects = [
     },
     tech: ['React.js', 'TypeScript', 'Tailwind CSS', 'Vite'],
     image: sgaCakrawalaImg,
-    hue: 285,
+    hue: 178,
     links: [{ type: 'live', url: 'https://sga-cakrawala.org' }],
   },
   {
@@ -169,7 +169,7 @@ export const projects = [
     },
     tech: ['React.js', 'TypeScript', 'Tailwind CSS'],
     image: cakFestImg,
-    hue: 322,
+    hue: 292,
     links: [{ type: 'live', url: 'https://cakfest.sga-cakrawala.org' }],
   },
   {
@@ -181,10 +181,10 @@ export const projects = [
     },
     tech: ['React.js', 'SCSS', 'Axios'],
     image: movieCatalogImg,
-    hue: 195,
+    hue: 34,
     links: [
-      { type: 'github', url: 'https://github.com/sulthanrizal/Test_Project_Tmdb' },
       { type: 'live', url: 'https://test-project-tmdb.vercel.app/' },
+      { type: 'github', url: 'https://github.com/sulthanrizal/Test_Project_Tmdb' },
     ],
   },
   {
@@ -196,7 +196,7 @@ export const projects = [
     },
     tech: ['React.js', 'SCSS', 'JavaScript'],
     image: ptAltindoImg,
-    hue: 210,
+    hue: 28,
     links: [{ type: 'live', url: 'https://pt-altindo-mitra-perkasa.vercel.app/' }],
   },
   {
@@ -208,7 +208,7 @@ export const projects = [
     },
     tech: ['React Native'],
     image: qurbanAsyikImg,
-    hue: 155,
+    hue: 218,
     links: [{ type: 'appstore', url: 'https://apps.apple.com/id/app/qurban-asyik/id6753735706?l=id' }],
   },
 ]
