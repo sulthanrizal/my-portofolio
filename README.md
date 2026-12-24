@@ -57,6 +57,12 @@ Tangerang Selatan, Indonesia | Des 2025 – Mar 2026
 - Mendesain UI mobile dan komponen inti menggunakan React Native.
 - Membantu integrasi API untuk fitur-fitur utama aplikasi.
 
+**FM-3D – Manajemen Fasilitas Gedung 3D** (2026)
+- Menampilkan gedung, lantai, ruangan, dan aset dalam 3D interaktif lengkap dengan indikator status.
+- Fitur: kelola aset, laporan kerusakan, jadwal maintenance, dan mode siang/malam.
+- Tech: React.js, TypeScript, Three.js, React Three Fiber, Zustand
+- Website: fm-3d-two.vercel.app | GitHub: github.com/sulthanrizal/FM-3D
+
 ## Pengalaman Organisasi
 
 **SGA Cakrawala** – Jakarta Selatan, Indonesia
@@ -82,7 +88,7 @@ Landing page satu halaman sudah dibangun (React + Vite + Three.js + Framer Motio
 - **Hero** — 3D interaktif (blob distorsi + wireframe + sparkles, merespons gerakan mouse), nama, CTA (View Projects / Download CV / GitHub)
 - **About** — ringkasan profil + kartu pendidikan
 - **Experience** — timeline 4 pengalaman kerja dengan tech tags
-- **Projects** — 6 kartu project, link Live Site/GitHub terbuka di tab baru
+- **Projects** — 7 kartu project, link Live Site/GitHub terbuka di tab baru
 - **Skills** — marquee berjalan + kategori skill
 - **Contact** — CTA GitHub & Download CV
 

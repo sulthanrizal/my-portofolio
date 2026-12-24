@@ -1,4 +1,5 @@
 import jobPortalImg from './assets/JobPortal.png'
+import fm3dImg from './assets/fm3d.jpg'
 import sgaCakrawalaImg from './assets/sgaCakrawala.jpg'
 import cakFestImg from './assets/cakrawalafestival.jpg'
 import movieCatalogImg from './assets/movieCatalog.jpg'
@@ -131,6 +132,21 @@ export const projects = [
     image: jobPortalImg,
     hue: 262,
     links: [{ type: 'live', url: 'https://lensahire.com/' }],
+  },
+  {
+    title: 'FM-3D',
+    context: { en: '3D Web App', id: 'Aplikasi Web 3D' },
+    description: {
+      en: 'Interactive 3D facility management — explore buildings, floors, and rooms, spot broken assets through live status indicators, and manage damage reports and maintenance.',
+      id: 'Manajemen fasilitas gedung dalam 3D interaktif — jelajahi gedung, lantai, dan ruangan, temukan aset rusak lewat indikator status, serta kelola laporan kerusakan dan maintenance.',
+    },
+    tech: ['React.js', 'TypeScript', 'Three.js', 'React Three Fiber', 'Zustand'],
+    image: fm3dImg,
+    hue: 165,
+    links: [
+      { type: 'live', url: 'https://fm-3d-two.vercel.app' },
+      { type: 'github', url: 'https://github.com/sulthanrizal/FM-3D' },
+    ],
   },
   {
     title: 'SGA Cakrawala',

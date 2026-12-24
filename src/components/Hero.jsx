@@ -85,7 +85,7 @@ export default function Hero() {
             <span>{t('hero.statWorkExp')}</span>
           </li>
           <li>
-            <strong>6+</strong>
+            <strong>7+</strong>
             <span>{t('hero.statProjectsShipped')}</span>
           </li>
           <li>
